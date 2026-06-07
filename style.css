@@ -1,0 +1,81 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: darkgrey;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  width: 900px;
+  padding: 40px;
+  background: rosybrown;
+  border-radius: 40px;
+  
+  box-shadow:
+    0 0 40px rgba(255, 255, 255, 0.8);
+}
+
+h1 {
+  text-align: center;
+  color: white;
+  margin-bottom: 40px;
+  font-size: 50px;
+  font-weight: normal;
+}
+
+.carousel {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-bottom: 30px;
+}
+
+.card {
+  width: 280px;
+  height: 190px;
+  background: white;
+  border-radius: 25px;
+  overflow: hidden;
+  
+  box-shadow:
+    0 8px 15px rgba(0, 0, 0, 0.4);
+}
+
+.card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.buttons button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 12px;
+  
+  
+  background: #001f1f;
+  color: white;
+  cursor: pointer;
+  box-shadow: whitesmoke;
+  
+  transition: 0.3s;
+}
+
+.buttons button:hover {
+  transform: scale(1.05);
+}
